@@ -1,0 +1,31 @@
+# Managing a server with Speedo Bot
+## Before you begin
+First, make sure you are a moderator in your server and have invited Speedo Bot using the invite link from the [README.md file](https://github.com/JavascriptLearner815/blob/master/README.md).
+## Basic Actions
+Speedo Bot supports a few basic actions you will need to manage a server on a basic level.
+To clear a certain amount of messages in a channel, you use the `speedo prune` command. 
+To use this command, you will need to supply a number from 1 to 99, which will be the amount of messages before this command's messages to 
+delete in bulk.
+
+**Note:** _Speedo Bot has the same restrictions as any other bot, so it can only delete messages in bulk that aren't older than 2 weeks.
+If you want to clear all the messages in a channel, just right-click it and click "Clone Channel", then delete the old one._
+
+To display basic server information, you would just use the `speedo server` command.
+
+To review and approve a user's avatar URL, use the `speedo avatar` command followed by their @username.
+
+If you don't mention someone by their @username, the bot will respond with your own avatar URL.
+## Roles & Permissions
+It's handy to have role & permission features in a bot. Let's review what this one has to offer about this.
+
+You can give someone a role by using `speedo role <user> <role> <reason>`, <user> meaning the guildMember to give the role to, <role> meaning the
+name of the role to give, and <reason> meaning the displayed reason, which will be shown by either DM or embed in the server.
+
+You can also check someone for a permission with `speedo has-permission <user> <permission>`.
+<permission> must be a valid permission from the [discord.js documentation](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
+## Moderation Actions
+These are the most important for bigger servers, as many people won't follow the rules.
+
+To kick or ban a member, just use `speedo kick <user> <reason>` or `speedo ban <user> <reason>`, and super quickly, they'll be kicked or banned.
+
+
