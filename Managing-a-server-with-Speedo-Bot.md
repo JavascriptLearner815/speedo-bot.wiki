@@ -21,6 +21,8 @@ It's handy to have role & permission features in a bot. Let's review what this o
 You can give someone a role by using `speedo role <user> <role> <reason>`, <user> meaning the guildMember to give the role to, <role> meaning the
 name of the role to give, and <reason> meaning the displayed reason, which will be shown by either DM or embed in the server.
 
+To remove a role, use `speedo remove-role <user> <role> <reason>`. An embed will be sent and the bot will *try* to DM that user.
+
 You can also check someone for a permission with `speedo has-permission <user> <permission>`.
 <permission> must be a valid permission from the [discord.js documentation](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS).
 ## Moderation Actions
