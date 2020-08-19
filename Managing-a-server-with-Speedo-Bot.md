@@ -32,4 +32,6 @@ These are the most important for bigger servers, as many people won't follow the
 
 To kick or ban a member, just use `speedo kick <user> <reason>` or `speedo ban <user> <reason>`, and super quickly, they'll be kicked or banned.
 
+**Note:** Because Speedo Bot is my own bot, it won't ban or kick me. Just right-click me and click "Kick SpeedoThreeSixty" or "Ban SpeedoThreeSixty" if you have to. But why would you? 🤔 
+
 
