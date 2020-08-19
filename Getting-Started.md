@@ -16,7 +16,7 @@ If you did this correctly, you should see a message in your #general channel wel
 Next, we will learn how to get all of Speedo Bot's commands, which will be very helpful to anyone. Go back to your server and create a #bot-commands
 channel if you wish, it is nice to have one if you can.
 
-Before you can get the list of all commands, make sure Speedo Bot can DM you, as the help embed will be DMed to them. 
+Before you can get the list of all commands, make sure Speedo Bot can DM you, as the help embed will be DMed to keep the server's chat clean. 
 
 Now, in that new #bot-commands channel, or your #general channel, type `speedo help`. Remember this prefix - you will use it for everything to do with
 bot commands.
