@@ -2,7 +2,7 @@
 ## Before you begin
 First, make sure you are a moderator in your server and have invited Speedo Bot using the invite link from the [README.md file](https://github.com/JavascriptLearner815/speedo-bot/blob/master/README.md).
 
-Also note that the `<reason>` argument is always mandatory, because every acceptable moderation action has a reasonable reason (unintended pun).
+Also note that the `<reason>` argument is always mandatory if present in the usage, because every acceptable moderation action has a reasonable reason (unintended pun).
 ## Basic Actions
 Speedo Bot supports a few basic actions you will need to manage a server on a basic level.
 To clear a certain amount of messages in a channel, you use the `speedo prune` command. 
