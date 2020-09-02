@@ -20,7 +20,7 @@ If you don't mention someone by their @username, the bot will respond with your 
 ## Roles & Permissions
 It's handy to have role & permission features in a bot. Let's review what this one has to offer about this.
 
-You can give someone a role by using `speedo role <user> <role> <reason>`, `<user>` meaning the [guildMember](https://discord.js.org/#/docs/main/stable/class/GuildMember) to give the role to, `<role>` meaning the
+You can give someone a role by using `speedo role <user> <role> <reason>`, `<user>` meaning the [User](https://discord.js.org/#/docs/main/stable/class/User) to find as a [GuildMember](https://discord.js.org/#/docs/main/stable/class/GuildMember) from the guild to give the role to, `<role>` meaning the
 name of the role to give, and `<reason>` meaning the displayed reason, which will be shown by either DM or embed in the server.
 
 To remove a role, use `speedo remove-role <user> <role> <reason>`. An embed will be sent and the bot will *try* to DM that user.
