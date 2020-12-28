@@ -21,7 +21,7 @@ Before you can get the list of all commands, make sure Speedo Bot can DM you, as
 Now, in that new #bot-commands channel, or your #general channel, type `speedo help`. Remember this prefix - you will use it for everything to do with
 bot commands.
 
-Then, go scroll to the top of your servers list. You should see a ping notification from a yellow-avatar user called Speedo Bot. If you don't,
+Then, go scroll to the top of your servers list. You should see a ping notification from a cat-avatar user called Speedo Bot. If you don't,
 the bot either crashed or it can't DM you.
 
 But a list of all the commands isn't very useful in getting detailed information about a specific command.
