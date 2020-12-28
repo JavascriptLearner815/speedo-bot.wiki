@@ -34,6 +34,6 @@ To kick or ban a member, just use `speedo kick <user> <reason>` or `speedo ban <
 
 To unban, use `speedo unban <id> <reason>`. To get a user's ID, right-click them and then click "Copy ID".
 
-**Note:** Because Speedo Bot is my own bot, it won't ban or kick me. Just right-click me and click "Kick SpeedoThreeSixty" or "Ban SpeedoThreeSixty" if you have to. But why would you? 🤔 
+**Note:** _Because Speedo Bot is my own bot, it won't ban or kick me. Just right-click me and click "Kick SpeedoThreeSixty" or "Ban SpeedoThreeSixty" if you have to. But why would you? 🤔_
 
 
