@@ -29,5 +29,5 @@ But a list of all the commands isn't very useful in getting detailed information
 To achieve this, all you would do is add a command name after the `speedo help` part.
 
 ### Next Topic
-[Managing a Server with Speedo Bot](https://github.com/JavascriptLearner815/speedo-bot/wiki/Managing-a-server-with-Speedo-Bot)
+[Managing a Server with Speedo Bot](https://github.com/JavascriptLearner815/speedo-bot/wiki/Managing-a-Server-with-Speedo-Bot)
 
