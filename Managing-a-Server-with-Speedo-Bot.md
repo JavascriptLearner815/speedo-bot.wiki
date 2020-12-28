@@ -1,4 +1,4 @@
-# Managing a server with Speedo Bot
+# Managing a Server with Speedo Bot
 ## Before you begin
 First, make sure you are a moderator in your server and have invited Speedo Bot using the invite link from the [README.md file](https://github.com/JavascriptLearner815/speedo-bot/blob/master/README.md).
 
